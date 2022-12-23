@@ -21,8 +21,6 @@ If you just want to make mods for Serious Sam using MSVC 6.0, you don't need to 
 
 # Visual Studio 2010
 
-*If you just want to make mods for Serious Sam just using MSVC 6.0, you don't need to install much.*
-
 1. Select "Custom" installation.
 2. In the next window leave `Visual C++` **ON** (with `X64 Compilers and Tools`).
 3. Turn everything else **OFF**.
