@@ -12,7 +12,10 @@ These macros are defined in the [property sheets](https://github.com/DreamyCecil
 
 These values cannot be sorted in any way. Specific characters were picked to be able to represent a specific game.
 
-For example, to check if it's any of the classic Serious Sam games, the condition can be written as: `SE1_GAME == SS_TFE || SE1_GAME == SS_TSE`.
+For example, to check if it's any of the classic Serious Sam games, the condition can be written as:
+```
+SE1_GAME == SS_TFE || SE1_GAME == SS_TSE
+```
 
 | Macro | Value (as char/integer) | Meaning |
 | --- | --- | --- |
@@ -38,7 +41,10 @@ For example, to check if it's any of the classic Serious Sam games, the conditio
 
 These values are relatively comparable and can be sorted in order of releases (from the oldest engine version to the newest).
 
-For example, to check if the game runs on any engine of Serious Sam Classics, the condition can be written as: `SE1_VER >= 105 && SE1_VER <= 110`.
+For example, to check if the game runs on any engine of Serious Sam Classics, the condition can be written as:
+```
+SE1_VER >= 105 && SE1_VER <= 110
+```
 
 | Macro | Value (as integer) | Official version | Games |
 | --- | --- | --- | --- |
