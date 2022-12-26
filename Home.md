@@ -1,8 +1,61 @@
-This is guides on what to install in the older Visual Studio versions.
+# Notes about the SDK
+
+## Preprocessor definitions
+
+This SDK defines special preprocessor definitions in order to determine which version of the engine and which game the project is being built for.
+
+These macros are defined in the [property sheets](https://github.com/DreamyCecil/SE1-ModSDK/blob/master/Sources/Properties/SeriousEngine.props) of the project itself, however [SDK includes](https://github.com/DreamyCecil/SE1-ModSDK/tree/includes) also make use of these macros.
+
+### Serious Engine 1 games
+
+`SE1_GAME` macro can defined as one of the following values, depending on the build configuration.
+
+| Macro | Value (as char/integer) | Meaning |
+| --- | --- | --- |
+| Croteam | | |
+| `SS_TFE` | `'F'` | Serious Sam: The First Encounter |
+| `SS_TSE` | `'S'` | Serious Sam: The Second Encounter |
+| `SS_XBX` | `'X'` | Serious Sam Xbox |
+| `SS_150` | `'B'` | b1.50 patch |
+| `SS_REV` | `'R'` | Serious Sam Classics: Revolution |
+| `SS_EVA` | `'A'` | Serious Sam Alpha (Evaluation Build) |
+| Third party | | |
+| `SE_ABZ` | `'a'` | Alpha Black Zero
+| `SE_BH3` | `'b'` | Bird Hunter 2003
+| `SE_CCS` | `'c'` | Carnivores: Cityscape
+| `SE_DH3` | `'d'` | Deer Hunter 2003
+| `SE_EC` | `'e'` | EuroCops
+| `SE_NF` | `'n'` | Nitro Family
+| `SE_LC` | `'l'` | Last Chaos
+
+### Serious Engine 1 versions
+
+`SE1_VER` macro can defined as one of the following values, depending on the build configuration.
+
+| Macro | Value (as integer) | Official version | Games |
+| --- | --- | --- | --- |
+| Development versions | | | |
+| `SE1_EVA` | `1` | unknown | Serious Sam Alpha (Evaluation Build) |
+| `SE1_PB1` | `10` | unknown | Serious Sam - Public Test 1 |
+| `SE1_PB2` | `20` | unknown | Serious Sam - Public Test 2 |
+| `SE1_PB21` | `21` | unknown | Serious Sam - Public Test 2.1 |
+| `SE1_100` | `100` | 1.00 / 1.00a / 1.00c | Official TFE release; TFE updates |
+| `SE1_101` | `101` | 1.01 | Regional TFE release |
+| `SE1_102` | `102` | 1.02 | TFE demo; Carnivores: Cityscape |
+| `SE1_104` | `104` | 1.04 | TFE update |
+| Retail versions | | | |
+| `SE1_105` | `105` | 1.05 | Steam/Gold Edition of TFE; Official TSE release; TSE demo |
+| `SE1_107` | `107` | 1.07 | Steam/Gold Edition of TSE |
+| `SE1_110` | `110` | 1.10 | SSR; Open-source |
+| `SE1_150` | `150` | 1.50 | SSX; b1.50 patch; Most third-party games |
+
+# Visual Studio intallation
+
+This is a guide on what to install for older Visual Studio versions.
 
 If you just want to make mods for Serious Sam using MSVC 6.0, you don't need to install many components for each studio.
 
-# Microsoft Visual C++ 6.0
+## Microsoft Visual C++ 6.0
 
 **Important!** If you're installing MSVC++ 6.0 on Windows 8 or newer, make sure to turn **OFF** the `Data Environment` option despite the warning that may pop up, otherwise the installation will not complete!
 
@@ -19,7 +72,7 @@ If you just want to make mods for Serious Sam using MSVC 6.0, you don't need to 
 7. If you get prompted to "overwrite JIT Settings", click "No".
 8. After the installation is complete, install **Service Pack 6**.
 
-# Visual Studio 2010
+## Visual Studio 2010
 
 1. Select "Custom" installation.
 2. In the next window leave `Visual C++` **ON** (with `X64 Compilers and Tools`).
