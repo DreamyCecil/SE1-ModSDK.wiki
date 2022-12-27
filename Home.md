@@ -43,7 +43,7 @@ These values are relatively comparable and can be sorted in order of releases (f
 
 For example, to check if the game runs on any engine of Serious Sam Classics, the condition can be written as:
 ```
-SE1_VER >= 105 && SE1_VER <= 110
+SE1_VER >= SE1_105 && SE1_VER <= SE1_110
 ```
 
 | Macro | Value (as integer) | Official version | Games |
