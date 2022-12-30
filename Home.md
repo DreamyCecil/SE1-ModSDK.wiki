@@ -4,7 +4,7 @@
 
 This SDK defines special preprocessor definitions in order to determine which version of the engine and which game the project is being built for.
 
-These macros are defined in the [property sheets](https://github.com/DreamyCecil/SE1-ModSDK/blob/master/Sources/Properties/SeriousEngine.props) of the project itself, however [SDK includes](https://github.com/DreamyCecil/SE1-ModSDK/tree/includes) also make use of these macros.
+These macros are defined in the [property sheets](https://github.com/DreamyCecil/SE1-ModSDK/blob/includes/Properties/SeriousEngine.props) of the includes, as well as in a [separate header file](https://github.com/DreamyCecil/SE1-ModSDK/blob/includes/Properties/SeriousEngine.h), if property sheets cannot be used. [SDK includes](https://github.com/DreamyCecil/SE1-ModSDK/tree/includes) also make use of these macros.
 
 ### Serious Engine 1 games
 
