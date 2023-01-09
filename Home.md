@@ -27,13 +27,14 @@ SE1_GAME == SS_TFE || SE1_GAME == SS_TSE
 | `SS_REV` | `'R'` | Serious Sam Classics: Revolution |
 | `SS_EVA` | `'A'` | Serious Sam Alpha (Evaluation Build) |
 | Third party | | |
-| `SE_ABZ` | `'a'` | Alpha Black Zero
-| `SE_BH3` | `'b'` | Bird Hunter 2003
-| `SE_CCS` | `'c'` | Carnivores: Cityscape
-| `SE_DH3` | `'d'` | Deer Hunter 2003
-| `SE_EC` | `'e'` | EuroCops
-| `SE_NF` | `'n'` | Nitro Family
-| `SE_LC` | `'l'` | Last Chaos
+| `SE_ABZ` | `'a'` | Alpha Black Zero |
+| `SE_BH3` | `'b'` | Bird Hunter 2003 |
+| `SE_CCS` | `'c'` | Carnivores: Cityscape |
+| `SE_DH3` | `'d'` | Deer Hunter 2003 |
+| `SE_EC` | `'e'` | EuroCops |
+| `SE_LC` | `'l'` | Last Chaos |
+| `SE_NF` | `'n'` | Nitro Family |
+| `SE_RK` | `'r'` | Rakion / Rakion: Chaos Force |
 
 ### Serious Engine 1 versions
 
