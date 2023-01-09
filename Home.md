@@ -59,7 +59,7 @@ SE1_VER >= SE1_105 && SE1_VER <= SE1_110
 | `SE1_104` | `104` | 1.04 | TFE update |
 | Retail versions | | | |
 | `SE1_105` | `105` | 1.05 | Steam/Gold Edition of TFE; Official TSE release; TSE demo |
-| `SE1_107` | `107` | 1.07 | Steam/Gold Edition of TSE |
+| `SE1_107` | `107` | 1.07 | Steam/Gold Edition of TSE; Bird Hunter 2003; Deer Hunter 2003 |
 | `SE1_110` | `110` | 1.10 | SSR; Open-source |
 | `SE1_150` | `150` | 1.50 | SSX; b1.50 patch; Most third-party games |
 
