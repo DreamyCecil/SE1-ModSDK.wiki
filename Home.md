@@ -64,7 +64,31 @@ SE1_VER >= SE1_105 && SE1_VER <= SE1_110
 | `SE1_110` | `110` | 1.10 | SSR; Open-source |
 | `SE1_150` | `150` | 1.50 | SSX; b1.50 patch; Most third-party games |
 
-# Visual Studio intallation
+## SDK configuration
+
+By default, each build configuration in the solution is set up the way that will build mods specifically for The First Encounter (with "TFE" in the middle of configuration names, i.e. `Debug_TFE105` and `Release_TFE105`) or The Second Encounter (with "TSE" in the middle of configuration names, i.e. any other configuration).
+
+You can customize this behavior and build The Second Encounter mod for The First Encounter and vice versa, if needed.
+
+Build configurations are setting up a specific value for the `SE1_GAME` macro (`SS_TFE` and `SS_TSE` for TFE and TSE respectively). In order to force a specific game, you can override these macros in projects' preprocessor definitions.
+
+1. Right click on any project in the solution and click "Properties".
+2. Select desired build configuration and go to "Configuration Properties" -> "C/C++" -> "Preprocessor".
+3. Select "Preprocessor Definitions" property and set the cursor right after `$(SamEnginePreproc);%(PreprocessorDefinitions);`.
+4. Insert `SE1_GAME=SS_TFE;` or `SE1_GAME=SS_TSE` depending on which game logic you want to use. It's **what you mod is** and **not the game** you want to build your mod for!
+4. Click "Apply" or "OK" and close the properties.
+
+This is, however, is not it. For example, if you decide to base your mod on the `EntitiesTSE` project to utilize its entities and logic but build under The First Encounter, the module will simply not build.
+
+To make it build instead of `EntitiesTFE`, follow these steps:
+1. Navigate the top menu and go to "Build" -> "Configuration Manager...".
+2. Select "Active solution configuration" of your choice (`Debug_TFE105` or `Release_TFE105`).
+3. Disable "Build" checkbox for the `EntitiesTFE` project and enable it for `EntitiesTSE` instead.
+4. Close the window.
+
+These steps work for any kind of configuration. You can even include your own "Entities" project in the solution and build that instead of either one from the SDK itself!
+
+# Visual Studio installation
 
 This is a guide on what to install for older Visual Studio versions.
 
