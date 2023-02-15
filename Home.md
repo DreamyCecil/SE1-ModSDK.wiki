@@ -1,5 +1,8 @@
 This wiki explains how this mod SDK works and what you can do with it.
 
+### Available pages
+- [SDK features](https://github.com/DreamyCecil/SE1-ModSDK/wiki/SDK-features)
+
 # Visual Studio installation
 
 This is a guide on what to install for older Visual Studio versions.
