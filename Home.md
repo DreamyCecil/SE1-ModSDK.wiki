@@ -18,10 +18,10 @@ If you just want to make mods for Serious Sam using MSVC 6.0, you don't need to 
 3. Go under `VC++ MFC and Template Libraries` and then `MS Foundation Class Libraries` and turn these **ON**:
 - [x] **Static Libraries for Unicode**
 - [x] **Shared Libraries for Unicode**
-4. Return back, go under `VC++ Runtime Libraries` and turn this **OFF**:
-- [ ] **CRT Source Code**
-5. Return back, go under `VC++ MFC and Template Libraries` and then `MS Foundation Class Libraries` and turn this **OFF**:
+4. In the same place turn this **OFF**:
 - [ ] **Browser Database**
+5. Return back twice, go under `VC++ Runtime Libraries` and turn this **OFF**:
+- [ ] **CRT Source Code**
 6. Register environment variables in the next window and proceed.
 7. If you get prompted to "overwrite JIT Settings", click "No".
 8. After the installation is complete, install **Service Pack 6**.
