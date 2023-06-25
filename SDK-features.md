@@ -6,7 +6,7 @@ These macros are defined in the [property sheets](https://github.com/DreamyCecil
 
 ## Serious Engine 1 games
 
-`SE1_GAME` macro can defined as one of the following values, depending on the build configuration.
+`SE1_GAME` macro can be defined as one of the following values, depending on the build configuration.
 
 These values cannot be sorted in any way. Specific characters were picked to be able to represent a specific game.
 
@@ -36,7 +36,7 @@ SE1_GAME == SS_TFE || SE1_GAME == SS_TSE
 
 ## Serious Engine 1 versions
 
-`SE1_VER` macro can defined as one of the following values, depending on the build configuration.
+`SE1_VER` macro can be defined as one of the following values, depending on the build configuration.
 
 These values are relatively comparable and can be sorted in order of releases (from the oldest engine version to the newest).
 
