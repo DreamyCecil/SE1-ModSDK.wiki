@@ -52,8 +52,7 @@ SE1_VER >= SE1_105 && SE1_VER <= SE1_110
 | `SE1_PB1` | `10` | unknown | Serious Sam - Public Test 1 |
 | `SE1_PB2` | `20` | unknown | Serious Sam - Public Test 2 |
 | `SE1_PB21` | `21` | unknown | Serious Sam - Public Test 2.1 |
-| `SE1_100` | `100` | 1.00 / 1.00a / 1.00c | Official TFE release; TFE updates |
-| `SE1_101` | `101` | 1.01 | Regional TFE release |
+| `SE1_100` | `100` | 1.00 / 1.00a / 1.00b / 1.00c | Official & regional TFE releases |
 | `SE1_102` | `102` | 1.02 | TFE demo; Carnivores: Cityscape |
 | `SE1_104` | `104` | 1.04 | TFE update |
 | Retail versions | | | |
