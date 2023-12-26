@@ -12,7 +12,9 @@ These values cannot be sorted in any way. Specific characters were picked to be 
 
 For example, to check if it's any of the classic Serious Sam games, the condition can be written as:
 ```
-SE1_GAME == SS_TFE || SE1_GAME == SS_TSE
+#if SE1_GAME == SS_TFE || SE1_GAME == SS_TSE
+  // ...
+#endif
 ```
 
 | Macro | Value (as char/integer) | Meaning |
@@ -74,10 +76,10 @@ Build configurations are setting up a specific value for the `SE1_GAME` macro (`
 1. Right click on any project in the solution and click "Properties".
 2. Select desired build configuration and go to "Configuration Properties" -> "C/C++" -> "Preprocessor".
 3. Select "Preprocessor Definitions" property and set the cursor right after `$(SamEnginePreproc);%(PreprocessorDefinitions);`.
-4. Insert `SE1_GAME=SS_TFE;` or `SE1_GAME=SS_TSE` depending on which game logic you want to use. It's **what your mod is** and **not the game** you want to build your mod for!
+4. Insert `SE1_GAME=SS_TFE;` or `SE1_GAME=SS_TSE` depending on which game logic you want to use. It's ***what your mod is*** and ***not the game*** you want to build your mod for!
 4. Click "Apply" or "OK" and close the properties.
 
-This is, however, is not it. For example, if you decide to base your mod on the `EntitiesTSE` project to utilize its entities and logic but build under The First Encounter, the module will simply not build.
+This, however, is not it. For example, if you decide to base your mod on the `EntitiesTSE` project to utilize its entities and logic but build under The First Encounter, the module will simply not build.
 
 ## Building specific Entities project
 
