@@ -11,7 +11,7 @@ These macros are defined in the [property sheets](https://github.com/DreamyCecil
 These values cannot be sorted in any way. Specific characters were picked to be able to represent a specific game.
 
 For example, to check if it's any of the classic Serious Sam games, the condition can be written as:
-```
+```cpp
 #if SE1_GAME == SS_TFE || SE1_GAME == SS_TSE
   // ...
 #endif
