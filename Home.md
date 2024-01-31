@@ -11,7 +11,9 @@ If you just want to make mods for Serious Sam using MSVC 6.0, you don't need to 
 
 ## Microsoft Visual C++ 6.0
 
-**Important!** If you're installing MSVC++ 6.0 on Windows 8 or newer, make sure to turn **OFF** the `Data Environment` option despite the warning that may pop up, otherwise the installation will not complete!
+*These instructions are specifically for Professional Edition! Standard and Enterprise versions have not been tested.*
+
+*For Windows 8 and newer: You may pick any options of your choice but make sure to turn **OFF** the `Data Environment` option despite the warning that may pop up, otherwise the installation will not complete!*
 
 1. In the main options window leave `Microsoft Visual C++ 6.0` **ON** and turn everything else **OFF**.
 2. Go under the C++ option ("Change Option..." button) and leave everything **ON**.
