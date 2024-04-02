@@ -35,8 +35,8 @@ This SDK is designed to be built under the most relevant versions of Serious Eng
 
 In order to make the code compatible with these versions, you have to use **MSVC 6.0** compiler. Since this SDK is designed for modern IDEs, you cannot use an old compiler out of the box.
 
-1. Install **Microsoft Visual C++ 6.0** with Service Pack 6. [See guide with details](https://github.com/DreamyCecil/SE1-ModSDK/wiki#microsoft-visual-c-60).
-2. Install **Visual Studio 2010**. [See guide with details](https://github.com/DreamyCecil/SE1-ModSDK/wiki#visual-studio-2010).
+1. Install **Microsoft Visual C++ 6.0** with Service Pack 6. [See guide with details](Visual-Studio-Installation#microsoft-visual-c-60).
+2. Install **Visual Studio 2010**. [See guide with details](Visual-Studio-Installation#visual-studio-2010).
 3. Install [Daffodil](https://github.com/DreamyCecil/SE1-ModSDK/releases/download/daffodil/daffodil.zip), which contains build configurations for old compilers for **Visual Studio 2010**. [Source](https://github.com/manusoft-gh/manusoft-daffodil).
 4. (Optional) Install a Visual Studio of your choice (if it's newer than 2010).
 
