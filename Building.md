@@ -41,3 +41,11 @@ In order to make the code compatible with these versions, you have to use **MSVC
 4. (Optional) Install a Visual Studio of your choice (if it's newer than 2010).
 
 Before building projects, make sure that their platform toolset is set to `v60` (**Project properties** -> **Configuration Properties** -> **General** -> **Platform Toolset**).
+
+# Debugging
+
+Visual Studio after 2010 cannot use program database files (`.pdb`) that are generated with **MSVC 6.0**, making traditional debugging impossible.
+
+There are two ways around this:
+1. Attach to the running process using **Microsoft Visual C++ 6.0** or **Visual Studio 2010**.
+2. Build under **Serious Engine 1.10** using the same IDE that was used for the engine sources and debug using it.
