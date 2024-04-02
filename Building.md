@@ -1,7 +1,10 @@
-This guide explains how to build projects under any version of **Serious Engine 1** on modern Windows systems.
+> This guide explains how to build projects under any version of **Serious Engine 1** on modern Windows systems.
 
 # Project setup
-Before building, make sure to update all submodules in the repository by running `git submodule update --init --recursive`.
+Before building, make sure to update all submodules in the repository:
+```
+git submodule update --init --recursive
+```
 
 # Building under 1.10
 Any project derived from this SDK can be built under [Serious Engine 1.10](https://github.com/DreamyCecil/SE1-ModSDK/tree/includes/Engine110), including its forks. By default, this SDK includes:
