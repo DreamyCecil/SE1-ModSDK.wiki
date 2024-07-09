@@ -19,11 +19,11 @@ Any project derived from this SDK can be built under [Serious Engine 1.10](https
 Build configurations for 1.10 engines that you may encounter:
 - `Debug_TSE110` - Debug build for Serious Engine 1.10.
 - `Release_TSE110` - Release build for Serious Engine 1.10.
-- `Debug_SSR110` - Debug build for **Serious Sam: Revolution** (using [these headers and libraries](https://github.com/DreamyCecil/SE1-ModSDK/tree/includes/EngineRev) instead).
-- `Release_SSR110` - Release build for **Serious Sam: Revolution** (using [these headers and libraries](https://github.com/DreamyCecil/SE1-ModSDK/tree/includes/EngineRev) instead).
+- `Debug_SSR110` - Debug build for **Serious Sam: Revolution** (using headers and libraries under [`Includes/EngineRev`](https://github.com/DreamyCecil/SE1-ModSDK/tree/includes/EngineRev) instead).
+- `Release_SSR110` - Release build for **Serious Sam: Revolution** (using headers and libraries under [`Includes/EngineRev`](https://github.com/DreamyCecil/SE1-ModSDK/tree/includes/EngineRev) instead).
 
 ## Clean 1.10 sources
-> If you wish to build this SDK under clean 1.10 sources, you must use 2013's compiler for proper linking with the included libraries. Otherwise you need to manually rebuild them using your preferred compiler and replacing existing static libraries under `Includes/Engine110`.
+> If you wish to build this SDK under clean 1.10 sources, you must use 2013's compiler for proper linking with the included libraries. Otherwise you need to manually rebuild them using your preferred compiler and replace existing static libraries under `Includes/Engine110`.
 
 ## Forks of 1.10
 > If you wish to build this SDK under another version/fork of 1.10, follow these steps:

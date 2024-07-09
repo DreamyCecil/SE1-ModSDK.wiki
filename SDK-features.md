@@ -2,13 +2,15 @@
 
 This SDK defines special preprocessor definitions in order to determine which version of the engine and which game the project is being built for.
 
-These macros are defined in the [property sheets](https://github.com/DreamyCecil/SE1-ModSDK/blob/includes/Properties/SeriousEngine.props) of the includes, as well as in a [separate header file](https://github.com/DreamyCecil/SE1-ModSDK/blob/includes/Properties/SeriousEngine.h), if property sheets cannot be used. [SDK includes](https://github.com/DreamyCecil/SE1-ModSDK/tree/includes) also make use of these macros.
+These macros are defined in the [property sheets](https://github.com/DreamyCecil/SE1-ModSDK/blob/includes/Properties/SeriousEngine.props) of the includes, as well as in a [separate header file](https://github.com/DreamyCecil/SE1-ModSDK/blob/includes/Properties/SeriousEngine.h), if property sheets cannot be used.
+
+[SDK includes](https://github.com/DreamyCecil/SE1-ModSDK/tree/includes) also make use of these macros. If none of the following macros are ever defined prior to including Serious Engine headers, `Engine.h` of each version will automatically define them based on the used game SDK. For example, `Engine107/Engine/Engine.h` will include `Properties/SeriousEngine.h` and then define `SE1_GAME` as `SS_TSE` and `SE1_VER` as `SE1_107`.
 
 ## Serious Engine 1 games
 
 `SE1_GAME` macro can be defined as one of the following values, depending on the build configuration.
 
-These values cannot be sorted in any way. Specific characters were picked to be able to represent a specific game.
+These values cannot be sorted in any way. Specific characters have been picked in order to represent specific games.
 
 For example, to check if it's any of the classic Serious Sam games, the condition can be written as:
 ```cpp
@@ -43,8 +45,10 @@ For example, to check if it's any of the classic Serious Sam games, the conditio
 These values are relatively comparable and can be sorted in order of releases (from the oldest engine version to the newest).
 
 For example, to check if the game runs on any engine of Serious Sam Classics, the condition can be written as:
-```
-SE1_VER >= SE1_105 && SE1_VER <= SE1_110
+```cpp
+#if SE1_VER >= SE1_105 && SE1_VER <= SE1_110
+  // ...
+#endif
 ```
 
 | Macro | Value (as integer) | Official version | Games |
