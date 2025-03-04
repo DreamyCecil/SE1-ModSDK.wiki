@@ -2,6 +2,14 @@ This guide will show you what you need to install for older **Visual Studio** ve
 
 If you just want to make mods for Serious Sam using **MSVC 6.0**, you don't need to install many components for each studio.
 
+## Visual Studio 2010
+
+1. Select "Custom" installation.
+2. In the next window leave `Visual C++` **ON** (with `X64 Compilers and Tools`).
+3. Turn everything else **OFF**.
+
+If you want some variety, install `Visual C#` for Windows Forms and such. But if you're using newer studios, better stick to their features.
+
 ## Microsoft Visual C++ 6.0
 
 *These instructions are specifically for Professional Edition! Standard and Enterprise versions have not been tested.*
@@ -20,11 +28,3 @@ If you just want to make mods for Serious Sam using **MSVC 6.0**, you don't need
 6. Register environment variables in the next window and proceed.
 7. If you get prompted to "overwrite JIT Settings", click "No".
 8. After the installation is complete, install **Service Pack 6**.
-
-## Visual Studio 2010
-
-1. Select "Custom" installation.
-2. In the next window leave `Visual C++` **ON** (with `X64 Compilers and Tools`).
-3. Turn everything else **OFF**.
-
-If you want some variety, install `Visual C#` for Windows Forms and such. But if you're using newer studios, better stick to their features.
